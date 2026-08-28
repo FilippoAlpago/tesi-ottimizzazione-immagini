@@ -1,6 +1,5 @@
 # -----------------------------------------------------------------------------
-# Copia questo file in `config.py` e inserisci le tue API key.
-# `config.py` NON va condiviso (aggiungilo a .gitignore).
+# Copia questo file in `config.py` oppure crealo e inserisci le tue API key.
 # -----------------------------------------------------------------------------
 
 # Kraken.io  (lista di coppie key/secret)
